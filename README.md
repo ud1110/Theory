@@ -9,3 +9,5 @@
 **5_StructureFactor**: How structure factor is computed, and how to interpret it (also, in experiments, S(q) computed is the weighted Structure Factor, which considers all atoms, not just one kind of atom)
 
 **6_ReODecomposition**: Decomposition of Reorientation time into different components to isolate every effect
+
+**7_SOAP+FPS**: Using SOAP to describe the system, and FPS to choose the frames which are most different
